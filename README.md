@@ -1,17 +1,24 @@
-# Donut Downhill
+# Donut Bike Park
 
-A 3D mountain bike trick game that runs in a web browser, on a phone or a computer.
+A 3D open world mountain bike game that runs in a web browser, on a phone or a computer.
 
 **Play it:** https://juliancheetham1985.github.io/donut-downhill/
 
+## What's in the park
+
+- **Six downhill tracks**, from easy to pro.
+- **Three jump lines:** small, medium and large.
+- **Two mega jumps:** one lands on dirt, one on an airbag.
+- A chairlift, and pink rings that take you back to the top of a run.
+
 ## How to play
 
+- **Left thumb:** steer, and lean forward or back.
 - **Pump:** hold it on downslopes for speed. Let go to hop.
-- **Back / Forward:** lean in the air to flip.
-- **Trick pad:** hold a direction in the air, and let go before you land.
-- **Quests:** each one earns points. Enough points pass the trail and unlock the next.
+- **Tricks:** on a jump, hold the button and slide to a trick. Let go before you land.
+- **Front and rear brakes:** the front stops harder, the rear slides the back wheel.
 
-On a keyboard, the left and right arrows lean, Space pumps, the up arrow hops, and W A S D do tricks.
+On a keyboard: A and D steer, up and down arrows lean, W pedals, S is the rear brake, Shift is the front brake, Space pumps, 1 to 8 do tricks, C changes view and R puts you back on track.
 
 ## About
 
