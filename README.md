@@ -18,7 +18,7 @@ V1, V2, dirt jumper, BMX and a motocross bike. Every bike works on every map.
 ## How to play
 
 - **Left thumb:** steer, and lean forward or back. In the air, it flips and spins the bike.
-- **Pump:** hold it on downslopes for speed. Let go to hop. In the air, it brings you down faster.
+- **Pump:** tap it to hop. Hold it on downslopes for speed; letting go also hops. In the air, it brings you down faster.
 - **Pedal:** hold it to speed up. In the air, slide it sideways to whip.
 - **Tricks:** on a jump, hold the button and slide to a trick. Let go before you land.
 - **Front and rear brakes:** the front stops harder, the rear slides the back wheel.
